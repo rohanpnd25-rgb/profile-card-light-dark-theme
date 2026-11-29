@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-container">
+        <div class="theme-buttons"> 
+            <button type="button" onclick="setLight()">☀ Light</button>
+            <button type="button" onclick="setDark()">🌙 Dark</button>
+        </div>
+
+        <section class="profile-card">
+            <div class="profile-content">
+                <img src="dark.jpg" alt="Profile picture" class="profile-image dark-image">
+                <img src="light.jpg" alt="Profile picture" class="profile-image light-image">
+
+                <h1>Rohan Pandey</h1>
+                <p class="bio">
+                    Creative web developer who enjoys building clean,
+                    responsive websites. Currently learning
+                    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">HTML, CSS and JavaScript</a>.
+                </p>
+
+                <a class="contact-button" href="mailto:alex@example.com">
+                    <img src="icons/email.svg" alt="" class="button-icon">
+                    Get in touch
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <img src="icons/instagram.svg" alt="Instagram">
+                </a>
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+                    <img src="icons/tiktok.svg" alt="TikTok">
+                </a>
+                <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+                    <img src="icons/twitter.svg" alt="Twitter">
+                </a>
+                <a href="https://example.com/" target="_blank" rel="noopener" aria-label="Website">
+                    <img src="icons/website.svg" alt="Website">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
